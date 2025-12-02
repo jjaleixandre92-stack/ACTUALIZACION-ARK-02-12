@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Actualización del Servidor – Cambios Post-Lanzamiento</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fff;
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+            padding: 20px;
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        header img {
+            width: 200px;
+            border-radius: 8px;
+        }
+
+        .content {
+            background-color: #000;
+            color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        h1 {
+            color: #ff6600;
+            font-size: 24px;
+        }
+
+        h2 {
+            color: #ff6600;
+            margin-top: 20px;
+        }
+
+        ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        .emoji {
+            margin-right: 10px;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            color: #888;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <img src="https://i.imgur.com/vcCDDWu.png" alt="Logo del Servidor">
+    </header>
+
+    <div class="content">
+        <h1>🔧 Actualización del Servidor – Cambios Post-Lanzamiento @everyone</h1>
+
+        <h2>📜 **Reglas Generales:**</h2>
+        <ul>
+            <li><span class="emoji">⚡</span>Solo se puede tener un **volador de nivel 15+** tras completar la misión principal.</li>
+            <li><span class="emoji">⚡</span>**Máximo 1 volador por persona.**</li>
+            <li><span class="emoji">⚡</span>**Cría de voladores prohibida.**</li>
+            <li><span class="emoji">⚡</span>**Se van a revisar las hachas, picos y ballestas.** Cualquier que no tenga nombre de crafteo o la haya comprado en la tienda será requisada.</li>
+        </ul>
+
+        <h2>🦖 **Dinosaurios**</h2>
+        <ul>
+            <li><span class="emoji">🦇</span><strong>Voladores:</strong> Límite: **1 volador por persona.** Prohibida la cría. Todo volador **NO** castrado será requisado.</li>
+            <li><span class="emoji">🐉</span><strong>Dwarf Drakara:</strong> Ya se puede tamear después de elegir facción. Sin necesidad de entregarlo al Avatar Rojo. Ítem de tameo añadido a la tienda.</li>
+            <li><span class="emoji">🎲</span><strong>Desbloqueo de Nuevas Criaturas:</strong> Miércoles: nuevos dinos cada semana. Método: Anuncio de tier/ruleta en Discord.</li>
+            <li><span class="emoji">⚔️</span><strong>Loot de Alphas:</strong> Se ha **reducido el loot de los Alphas.** Loot superior a *Tambaleante* debe ser vendido a los **Avatares Rojos**. **Herramientas/armas superiores a Tambaleante sin vender serán requisadas.**</li>
+        </ul>
+
+        <h2>🛒 **Tiendas**</h2>
+        <ul>
+            <li><span class="emoji">💰</span><strong>Precios modificados:</strong> Subirán dependiendo de las ventas de cada recurso/trofeo. Armas, herramientas y armaduras ahora más caras para generar **rol entre jugadores.**</li>
+            <li><span class="emoji">📦</span><strong>Nuevos Ítems en Tienda:</strong> **Ítem para tamear Drakara.** **Ítem para tamear Gecko.** **Mochilas.**</li>
+        </ul>
+
+        <h2>🔧 **Mods**</h2>
+        <ul>
+            <li><span class="emoji">⚙️</span>Se ha mejorado el mod de trabajos, ya funcionan las misiones (mantén pulsado E).</li>
+            <li><span class="emoji">⚙️</span>Se han cambiado algunos engramas para solo poder realizarlos con los materiales de las profesiones.</li>
+        </ul>
+
+        <div class="footer">
+            <p>¡Esperamos que estos cambios mejoren la experiencia! 💫</p>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
